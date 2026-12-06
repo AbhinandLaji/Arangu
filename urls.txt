@@ -1,0 +1,152 @@
+# URL | license_status | publisher
+# --- Wikipedia (Open / CC BY-SA) ---
+https://en.wikipedia.org/wiki/Kathakali | open | Wikipedia
+https://en.wikipedia.org/wiki/Koodiyattam | open | Wikipedia
+https://en.wikipedia.org/wiki/Mohiniyattam | open | Wikipedia
+https://en.wikipedia.org/wiki/Theyyam | open | Wikipedia
+https://en.wikipedia.org/wiki/Chenda | open | Wikipedia
+
+# --- UNESCO, Kerala Tourism & Sahapedia ---
+https://ich.unesco.org/en/RL/kutiyattam-sanskrit-theatre-00010 | unverified | UNESCO
+https://www.keralatourism.org/artforms/kathakali-kerala-theatre/15/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/kutiyattam-sanskrit-theater/24/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/mohiniyattam-classical-dance/19/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/theyyam-ritual/1/ | unverified | Kerala Tourism
+http://www.sahapedia.org/kutiyattam | unverified | Sahapedia
+
+# === Batch 2: 30 URLs (Art Forms, Instruments, Institutions & Artists) ===
+
+# --- UNESCO (1) ---
+https://ich.unesco.org/en/RL/mudiyettu-ritual-theatre-and-dance-drama-of-kerala-00345 | unverified | UNESCO
+
+# --- Kerala Tourism (10) ---
+https://www.keralatourism.org/artforms/mudiyettu-ritual-art/5/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/krishnanattom-temple-art/18/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/thullal-performing-art/23/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/koothu-performing-art/6/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/patayani-ritual-art/2/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/margomkali-folk-art/12/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/oppana-performing-art/17/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/thiruvathirakali/21/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/velakali-martial-art/10/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/kalaripayattu-martial-art-kerala/27/ | unverified | Kerala Tourism
+
+# --- Sahapedia (5) ---
+http://www.sahapedia.org/mizhavu-and-other-musical-instruments-kutiyattam | unverified | Sahapedia
+http://www.sahapedia.org/traditions-mohiniyattam | unverified | Sahapedia
+http://www.sahapedia.org/conversation-madavoor-vasudevan-nair-kathakali-and-kaplingadan-style | unverified | Sahapedia
+http://www.sahapedia.org/kutiyattam-conversation-ammanur-parameswaran-chakyar | unverified | Sahapedia
+http://www.sahapedia.org/kutiyattam-conversation-unnikrishnan-nambiar | unverified | Sahapedia
+
+# --- Wikipedia: Art Forms, Instruments, Institutions & Artists (14) ---
+https://en.wikipedia.org/wiki/Mudiyettu | open | Wikipedia
+https://en.wikipedia.org/wiki/Chakyar_koothu | open | Wikipedia
+https://en.wikipedia.org/wiki/Ottan_Thullal | open | Wikipedia
+https://en.wikipedia.org/wiki/Oppana | open | Wikipedia
+https://en.wikipedia.org/wiki/Kalaripayattu | open | Wikipedia
+https://en.wikipedia.org/wiki/Madhalam | open | Wikipedia
+https://en.wikipedia.org/wiki/Sopana_Sangeetham | open | Wikipedia
+https://en.wikipedia.org/wiki/Music_of_Kerala | open | Wikipedia
+https://en.wikipedia.org/wiki/Kerala_Kalamandalam | open | Wikipedia
+https://en.wikipedia.org/wiki/Kalamandalam_Gopi | open | Wikipedia
+https://en.wikipedia.org/wiki/Kalamandalam_Kalyanikutty_Amma | open | Wikipedia
+https://en.wikipedia.org/wiki/Pallavur_Appu_Marar | open | Wikipedia
+
+# === Batch 3: 35 URLs (Folk/Ritual Arts, Instruments, Texts, Venues & Artists) ===
+
+# --- Kerala Tourism (5) ---
+https://www.keralatourism.org/artforms/tholppavakkoothu-shadow-puppetry/9/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/chavittunatakom-performing-art/16/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/kolkali-folk-art/22/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/duffmuttu-performing-art/25/ | unverified | Kerala Tourism
+https://www.keralatourism.org/artforms/kummattikkali-folk-art/26/ | unverified | Kerala Tourism
+
+# --- Sahapedia (1) ---
+http://www.sahapedia.org/neelamperoor-padayani-festival-of-kerala-0 | unverified | Sahapedia
+
+# --- Wikipedia: Art Forms & Venues (13) ---
+https://en.wikipedia.org/wiki/Krishnanattam | open | Wikipedia
+https://en.wikipedia.org/wiki/Padayani | open | Wikipedia
+https://en.wikipedia.org/wiki/Nangiar_koothu | open | Wikipedia
+https://en.wikipedia.org/wiki/Tholpavakoothu | open | Wikipedia
+https://en.wikipedia.org/wiki/Chavittu_Nadakam | open | Wikipedia
+https://en.wikipedia.org/wiki/Margamkali | open | Wikipedia
+https://en.wikipedia.org/wiki/Thiruvathirakali | open | Wikipedia
+https://en.wikipedia.org/wiki/Velakali | open | Wikipedia
+https://en.wikipedia.org/wiki/Pulikali | open | Wikipedia
+https://en.wikipedia.org/wiki/Kolkali | open | Wikipedia
+https://en.wikipedia.org/wiki/Duffmuttu | open | Wikipedia
+https://en.wikipedia.org/wiki/Kummattikali | open | Wikipedia
+https://en.wikipedia.org/wiki/Koothambalam | open | Wikipedia
+
+# --- Wikipedia: Instruments, Music & Classical Texts (6) ---
+https://en.wikipedia.org/wiki/Idakka | open | Wikipedia
+https://en.wikipedia.org/wiki/Panchavadyam | open | Wikipedia
+https://en.wikipedia.org/wiki/Pandi_Melam | open | Wikipedia
+https://en.wikipedia.org/wiki/Pulluvan_Paattu | open | Wikipedia
+https://en.wikipedia.org/wiki/Attakatha | open | Wikipedia
+https://en.wikipedia.org/wiki/Natya_Shastra | open | Wikipedia
+
+# --- Wikipedia: Founders, Poets & Master Artists (10) ---
+https://en.wikipedia.org/wiki/Unnayi_Variyar | open | Wikipedia
+https://en.wikipedia.org/wiki/Kunchan_Nambiar | open | Wikipedia
+https://en.wikipedia.org/wiki/Vallathol_Narayana_Menon | open | Wikipedia
+https://en.wikipedia.org/wiki/Mani_Madhava_Chakyar | open | Wikipedia
+https://en.wikipedia.org/wiki/Mani_Damodara_Chakyar | open | Wikipedia
+https://en.wikipedia.org/wiki/Ramankutty_Nair | open | Wikipedia
+https://en.wikipedia.org/wiki/Kalamandalam_Krishnan_Nair | open | Wikipedia
+https://en.wikipedia.org/wiki/Kalamandalam_Hyderali | open | Wikipedia
+https://en.wikipedia.org/wiki/K._K._Ramachandra_Pulavar | open | Wikipedia
+https://en.wikipedia.org/wiki/K._Vishwanatha_Pulavar | open | Wikipedia
+
+# === Batch 4: 40 URLs (Ritual/Folk Arts, Percussion, Festivals, Institutions & Masters) ===
+
+# --- Sahapedia (1) ---
+http://www.sahapedia.org/performing-arts-region | unverified | Sahapedia
+
+# --- Wikipedia: Ritual, Folk & Narrative Arts (8) ---
+https://en.wikipedia.org/wiki/Thirayattam | open | Wikipedia
+https://en.wikipedia.org/wiki/Kalampattu | open | Wikipedia
+https://en.wikipedia.org/wiki/Kadhaprasangam | open | Wikipedia
+https://en.wikipedia.org/wiki/Poorakkali | open | Wikipedia
+https://en.wikipedia.org/wiki/Kakkarissi_Natakam | open | Wikipedia
+https://en.wikipedia.org/wiki/Thottam_Pattu | open | Wikipedia
+https://en.wikipedia.org/wiki/Seethakali | open | Wikipedia
+https://en.wikipedia.org/wiki/Culture_of_Kerala | open | Wikipedia
+
+# --- Wikipedia: Instruments, Ensembles & Festivals (9) ---
+https://en.wikipedia.org/wiki/Timila | open | Wikipedia
+https://en.wikipedia.org/wiki/Panchari_melam | open | Wikipedia
+https://en.wikipedia.org/wiki/Ilanjithara_Melam | open | Wikipedia
+https://en.wikipedia.org/wiki/Ilathalam | open | Wikipedia
+https://en.wikipedia.org/wiki/Kurumkuzhal | open | Wikipedia
+https://en.wikipedia.org/wiki/Chengila | open | Wikipedia
+https://en.wikipedia.org/wiki/Thrissur_Pooram | open | Wikipedia
+https://en.wikipedia.org/wiki/Onam | open | Wikipedia
+https://en.wikipedia.org/wiki/Attukal_Pongala | open | Wikipedia
+
+# --- Wikipedia: Cultural Institutions (4) ---
+https://en.wikipedia.org/wiki/Kerala_Folklore_Academy | open | Wikipedia
+https://en.wikipedia.org/wiki/Kerala_Sangeetha_Nataka_Akademi | open | Wikipedia
+https://en.wikipedia.org/wiki/Natanakairali | open | Wikipedia
+https://en.wikipedia.org/wiki/Sangeet_Natak_Akademi | open | Wikipedia
+
+# --- Wikipedia: Royal Patrons, Reformers & Master Artists (18) ---
+https://en.wikipedia.org/wiki/Swathi_Thirunal_Rama_Varma | open | Wikipedia
+https://en.wikipedia.org/wiki/Irayimman_Thampi | open | Wikipedia
+https://en.wikipedia.org/wiki/Kottayathu_Thampuran | open | Wikipedia
+https://en.wikipedia.org/wiki/Kottarakkara_Thampuran | open | Wikipedia
+https://en.wikipedia.org/wiki/Pattikkamthodi_Ravunni_Menon | open | Wikipedia
+https://en.wikipedia.org/wiki/Vazhenkada_Kunchu_Nair | open | Wikipedia
+https://en.wikipedia.org/wiki/Keezhpadam_Kumaran_Nair | open | Wikipedia
+https://en.wikipedia.org/wiki/Kalamandalam_Padmanabhan_Nair | open | Wikipedia
+https://en.wikipedia.org/wiki/Madavoor_Vasudevan_Nair | open | Wikipedia
+https://en.wikipedia.org/wiki/Kottakkal_Sivaraman | open | Wikipedia
+https://en.wikipedia.org/wiki/Guru_Gopinath | open | Wikipedia
+https://en.wikipedia.org/wiki/Kavalam_Narayana_Panicker | open | Wikipedia
+https://en.wikipedia.org/wiki/Bharati_Shivaji | open | Wikipedia
+https://en.wikipedia.org/wiki/Kalamandalam_Satyabhama | open | Wikipedia
+https://en.wikipedia.org/wiki/Kalamandalam_Sivan_Namboodiri | open | Wikipedia
+https://en.wikipedia.org/wiki/P._K._Narayanan_Nambiar | open | Wikipedia
+https://en.wikipedia.org/wiki/Peruvanam_Kuttan_Marar | open | Wikipedia
+https://en.wikipedia.org/wiki/Mattannoor_Sankarankutty | open | Wikipedia
