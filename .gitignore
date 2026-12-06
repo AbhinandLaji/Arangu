@@ -1,0 +1,10 @@
+.env
+agent_env/
+cache/
+index/
+results/
+__pycache__/
+*.pyc
+.DS_Store
+raw_downloads/*
+!raw_downloads/.gitkeep
